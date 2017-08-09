@@ -34,8 +34,8 @@ limit: Int //Limit the amount of stories you'll get
 
 _Expect_: `null` or an array of [Stories](https://github.com/kliptonize/wildcards-api/wiki/Models#story)] here.
 
-#### myStories: [[Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)]
-Get all the stories linked to your feed. 
+#### myFollowedStories: [[Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)]
+Get all the stories you are following
 _Expect_: `null` or an array of [Stories](https://github.com/kliptonize/wildcards-api/wiki/Models#story).
 
 #### story(id: ID!): [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)
@@ -55,4 +55,27 @@ Get an array of Tags, or well, strings..
 _Expect_: `null` or an array of [Tags](https://github.com/kliptonize/wildcards-api/wiki/Models#tags)
 
 ### Mutation
-..none, for now :)
+#### followStory(id: ID!): [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)
+Start following a story (it will appear in "myFollowedStories" and "feed")
+```
+mutation{
+   followStory(
+      id: "ID_OF_STORY"
+   ), {
+      ...Set
+   }
+}
+```
+_Expect_: `null`(with an error) or a [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story).
+#### unfollowStory(id: ID!): [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)
+Unfollow a certain story, have it not appear in "myFollowedStories" and "feed" anymore
+```
+mutation{
+   unfollowStory(
+      id: "ID_OF_STORY"
+   ), {
+      ...Set
+   }
+}
+```
+_Expect_: `null`(with an error) or a [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story).
