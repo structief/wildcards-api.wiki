@@ -4,7 +4,7 @@ Easy, it's a [JWT](https://jwt.io/introduction/)-authentication!
 Do a `POST` to `/authenticate/identify` (OVER HTTPS) with the following body
 ```
 {
-   device_id: YOUR_UNIQUE_DEVICE_ID
+   device_uuid: YOUR_UNIQUE_DEVICE_UUID
 }
 ```
 You'll receive an object with a token, the expected way of adding it to the header of your next calls, and an expiration date, like so:
