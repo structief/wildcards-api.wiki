@@ -16,6 +16,9 @@ You can query these fields:
 * **topic**: topic of the story (type: `Topic`)
 * **cards**: cards linked to this story (type: `Array[Card]`)
 * **amountOfCards**: amount of cards in this story, so you don't have to count 'm yourself (type: `Int`)
+* **hasUpdates**: will return true if there are cards to this story that your device has not seen (type: `Boolean`)
+* **created**: return the timestamp of creation (type: `Int`)
+* **modified**: return the timestamp of last modification (type: `Int`)
 
 ## Cards
 A card contains a bit of information linked to a story. Stories can be infinitely extended with cards, so users can stay up to date on the information linked to an event happening.
