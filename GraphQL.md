@@ -54,7 +54,7 @@ Get an array of Tags, or well, strings..
 
 _Expect_: `null` or an array of [Tags](https://github.com/kliptonize/wildcards-api/wiki/Models#tags)
 
-### Mutation
+### Mutations
 #### followStory(id: ID!): [Story](https://github.com/kliptonize/wildcards-api/wiki/Models#story)
 Start following a story (it will appear in "myFollowedStories" and "feed")
 ```
